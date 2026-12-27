@@ -1,6 +1,6 @@
 ---
 title: "从大模型销售到面包店 FDE，真正的 AI 落地，要先看懂一门生意｜别处上岸 EP11"
-date: 2026-08-25 09:14:36
+date: 2026-08-25
 module: interviews
 status: published
 ---

@@ -1,6 +1,6 @@
 ---
 title: "走进充满褶皱的 AI 现场：读 Kimi 16 家企业观察与我的一线对照"
-date: 2026-12-03 08:31:33
+date: 2026-12-03
 module: field-notes
 status: published
 ---

@@ -1,6 +1,6 @@
 ---
 title: "AI 公司的下一道坎不在模型：汉坤 AI 论坛的 36 条笔记"
-date: 2026-11-24 08:13:28
+date: 2026-11-24
 module: field-notes
 status: published
 ---

@@ -2,7 +2,7 @@
 title: "AI 产品为什么必须在客户现场完成最后一次定义？"
 date: 2026-08-05
 module: 02-poc-and-delivery-boundary
-status: draft-refined-2026-12
+status: published-refined-2026-12
 ---
 
 # AI 产品为什么必须在客户现场完成最后一次定义？

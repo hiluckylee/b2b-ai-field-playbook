@@ -31,7 +31,7 @@ flowchart LR
 
 ---
 
-## 完整蓝图目录（`✅ 已上线` / `📝 计划更新`）
+## 完整蓝图目录（`✅ 已上线` / `🔗 外链摘要` / `📝 计划更新`）
 
 > 这份仓库按“持续共建（Build in Public）”的方式推进：先把完整蓝图和已经打磨好的核心内容放上来，标有 `📝 计划更新` 的章节会按周陆续补齐。
 
@@ -61,7 +61,7 @@ flowchart LR
 
 ### 04｜组织角色与商业定价（`04-org-and-pricing/`）
 - ✅ [01｜FDE 到底值多少钱？这可能不只是一个工资问题](04-org-and-pricing/01-how-much-is-an-fde-worth.md)
-- ✅ [02｜企业内的 Agent 不是一个单纯的技术产品，而是一个组织命题](04-org-and-pricing/02-enterprise-agent-is-an-org-issue.md)
+- 🔗 [02｜企业内的 Agent 不是一个单纯的技术产品，而是一个组织命题（外链摘要，待补全文）](04-org-and-pricing/02-enterprise-agent-is-an-org-issue.md)
 - ✅ [03｜CIO 负责让 AI 进组织，FDE 负责让 AI 出结果](04-org-and-pricing/03-cio-and-fde.md)
 - 📝 `04｜听到一家企业有上万个 Agent，我为什么反而有点害怕？（微创新与生产化断层）`
 
@@ -88,6 +88,7 @@ flowchart LR
 - ✅ [模板｜一页 POC 验证契约与启动画布](templates/poc-validation-contract.md)
 - 📝 `模板｜商机进展与输单交叉复盘清单`
 - 📝 `模板｜自己接单 vs. 做引荐 算账与边界表`
+- ✅ [Skills 总览与安装说明](skills/README.md)
 - ✅ [Skill｜`deal-qualification-review`（客户纪要 → Gate 0 + 六道门判断与下一步）](skills/deal-qualification-review/SKILL.md)
 - ✅ [Skill｜`poc-contract-generator`（拟验证场景 → 一页 POC 验证契约）](skills/poc-contract-generator/SKILL.md)
 - ✅ [Skill｜`assess-agent-task-fit`（企业业务任务 AI 适用性与 S1–S4 风险评估）](skills/assess-agent-task-fit/SKILL.md)
@@ -107,4 +108,5 @@ flowchart LR
 - **作者**：LUCKYLEE，长期在一线做企业 AI 商业化、客户与伙伴生态、数据/后训练合作探索与 AI-native Sales 实践。
 - **公众号**：搜索 **「是LUCKYLEE」**（延伸阅读：[《做销售之后，我更深刻地理解 PMF、分销、产品迭代与组织协同》](https://mp.weixin.qq.com/s/3XRaRSLWfFMOhRTmnjgNPg)）
 - **1:1 商机诊断 / 生态合作梳理 / 工作台陪跑**：详见 [CONSULTING.md](CONSULTING.md)
-- **许可协议**：`templates/` 与 `skills/` 采用 MIT License；原创文章与笔记采用 CC BY-NC-SA 4.0（详见 [LICENSE](LICENSE)）。
+- **参与共建与 PR 指南**：欢迎勘误、补充行业玩家或分享一线案例，详见 [CONTRIBUTING.md](CONTRIBUTING.md)
+- **许可协议**：`templates/` 与 `skills/` 采用 MIT License；其余原创文章、图谱与配图采用 CC BY-NC-SA 4.0（详见 [LICENSE](LICENSE)）。

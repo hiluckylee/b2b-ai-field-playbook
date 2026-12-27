@@ -1,6 +1,6 @@
 ---
 title: "从用 AI 到卖 AI，我的销售工作到底变了多少？"
-date: 2026-11-13 16:37:42
+date: 2026-11-13
 module: 05-ai-native-sales-and-leverage
 status: published
 ---

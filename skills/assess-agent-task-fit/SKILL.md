@@ -57,7 +57,7 @@ Return:
 4. **Missing evidence or approvals**.
 5. **Smallest safe first trial**: input, environment, deliverable, time box, and reviewer.
 6. **Mandatory human confirmation points**.
-7. **Next tool**: recommend `frame-agent-task`, IT/security review, or a non-agent method.
+7. **Next tool**: recommend `poc-contract-generator` (when ready for a scoped trial/POC), IT/security review, or a non-agent method.
 
 Never use the assessment as employee performance evidence.
 

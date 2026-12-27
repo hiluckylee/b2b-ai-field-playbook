@@ -1,6 +1,6 @@
 ---
 title: "探索 AI-native Sales 过程中的阶段性思考"
-date: 2026-10-12 18:57:17
+date: 2026-10-12
 module: 05-ai-native-sales-and-leverage
 status: published
 ---

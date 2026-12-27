@@ -2,7 +2,7 @@
 title: "POC 不是免费试用"
 date: 2026-08-03
 module: 02-poc-and-delivery-boundary
-status: draft-refined-2026-12
+status: published-refined-2026-12
 ---
 
 # POC 不是免费试用

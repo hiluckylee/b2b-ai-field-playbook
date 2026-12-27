@@ -2,7 +2,7 @@
 title: "跟 AI 渠道伙伴聊合作，我想听他讲两单生意"
 date: 2026-11-16
 module: 03-data-post-training-and-ecosystem
-status: draft-refined-2026-12
+status: published-refined-2026-12
 ---
 
 # 跟 AI 渠道伙伴聊合作，我想听他讲两单生意

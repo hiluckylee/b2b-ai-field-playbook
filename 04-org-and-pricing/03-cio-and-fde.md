@@ -2,7 +2,7 @@
 title: "CIO 负责让 AI 进组织，FDE 负责让 AI 出结果"
 date: 2026-08-01
 module: 04-org-and-pricing
-status: draft-refined-2026-12
+status: published-refined-2026-12
 ---
 
 # CIO 负责让 AI 进组织，FDE 负责让 AI 出结果
